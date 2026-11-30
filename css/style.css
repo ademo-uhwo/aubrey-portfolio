@@ -3,13 +3,13 @@ Bootstrap Variables Override
 **********************************/
 :root {
     /* Replace your primary color from your UI Kit */
-    --bs-primary: #ff7900;
+    --bs-primary: #FFFEF7;
 
     /* Replace your secondary color from your UI Kit  */
-    --secondary-color: #f9d583;
+    --secondary-color: #4C2D10;
 
     /* Replace the main body font from your UI Kit */
-    --bs-font-serif: 'Zen Antique Soft', times, serif;
+    --bs-title-font: 'Zen Antique Soft', times, serif;
     --bs-body-font: 'Alan Sans', verdana, sans-serif;
 
     /* Optional: Replace gradient from your UI Kit */
@@ -18,7 +18,11 @@ Bootstrap Variables Override
     /* customs colors */
     --light-blue: #B8D7E8;
     --pink: #F1CEEB;
-
+    --yellow: #F6F9C8;
+    --sea-blue: #659EB9;
+    --sea-blue-dark: #317291;
+    --secondary-dark: #2C1907;
+    --white: #FFFFFF;
 }
 
 /********************************
@@ -28,6 +32,9 @@ Global Styles and UI Components
 
     /* Optional: Stretch the navbar across the full width */
     width: 100%;
+    font-family: var(--bs-title-font);
+    font-size: 24px;
+    color: var(--secondary-color);
 
     /* Optional: Add inner spacing to the navbar */
     padding: 1rem;
@@ -37,15 +44,17 @@ footer {
     /* Change footer background color */
     background-color: var(--bs-white);
     /* Optional: Change footer text color to white using variable */
-    color: var(--bs-dark);
-    /* Optional: Center footer elements */
     text-align: center;
+    font-family: var(--bs-title-font);
+    font-size: 24px;
+    color: var(--secondary-color);
 }
 
-footer .footer-social {
+footer .footer-up {
     /* Optional: Change size of footer icon */
     width: 24px;
-    margin: .5rem
+    margin: 1rem;
+    color: var(--secondary-color);
 }
 
 /* .btn-hero {
@@ -53,17 +62,27 @@ footer .footer-social {
     justify-self: center;
 } */
 
+.btn {
+
+    /* Optional: Change button padding */
+    padding: 4px 20px;
+    /* Optional: Change button font size */
+    font-size: 20px;
+    font-family: var(--bs-title-font);
+    color: var(--white);
+}
+
 .btn-primary {
     /* Optional: Change primary button background color to primary color */
-    background-color: var(--bs-primary);
+    background-color: var(--sea-blue);
     /* Optional: Remove primary button outline */
     border: none;
 }
 
 .btn-primary:hover {
     /* Optional: Change primary button hover state background and text color  */
-    background-color: var(--secondary-color);
-    color: var(--bs-dark);
+    background-color: var(--sea-blue-dark);
+    color: var(--white);
 }
 
 /********************************
@@ -78,8 +97,8 @@ h6 {
     /* Optional: Add letter spacing to all headings */
     letter-spacing: 0.0rem;
     /* Optional: Adjust font-weight to all headings */
-    font-weight: 800;
-    font-family: var(--bs-font-serif);
+    font-weight: 400;
+    font-family: var(--bs-title-font);
 }
 
 h2 {
@@ -143,7 +162,7 @@ img {
 }
 
 .hero img {
-    border-radius: 15px;
+    border-radius: 0px;
 }
 
 section {
@@ -151,7 +170,7 @@ section {
 }
 
 footer {
-    background-color: var(--secondary-color);
+    background-color: var(--light-blue);
 }
 
 svg {
@@ -343,14 +362,203 @@ svg {
     }
 }
 
+
+/********************************
+Homepage
+**********************************/
 .projects h2 {
     background-color: var(--light-blue);
-    padding: 0.5em;
-    color: #333;
+    padding: 0.2em;
+    color: var(--secondary-color);
+    font-size: 70px;
+}
+
+.logo img {
+    width: 100%;
+    height: auto;
+    max-width: 360px;
+}
+
+@media (max-width: 768px) {
+    .logo img {
+        max-width: 208px;
+    }
+}
+
+.sub-text {
+    font-size: 24px;
+    font-family: var(--bs-body-font);
+    color: #4C2D10;
+}
+
+.card {
+    border-radius: 18px;
+    border-color: var(--sea-blue);
+    border-width: 2px;
+    height: 416px;
 
 }
 
+.card-title {
+    font-size: 24px;
+    font-family: var(--bs-title-font);
+    color: #4C2D10;
+}
+
+.card-text {
+    font-size: 18px;
+    font-family: var(--bs-body-font);
+    color: #4C2D10;
+}
+
+.projects img {
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+    border-color: var(--sea-blue);
+    border-width: 2px;
+}
+
+.about h2 {
+    background-color: var(--pink);
+    padding: 0.2em;
+    color: var(--secondary-color);
+    font-size: 70px;
+}
+
+.bigger {
+    font-size: 36px;
+    font-family: var(--bs-body-font);
+    color: #4C2D10;
+}
+
+.intro-text {
+    font-size: 24px;
+    font-family: var(--bs-body-font);
+    color: #4C2D10;
+}
+
+.tools h5 {
+    font-size: 48px;
+    font-family: var(--bs-title-font);
+    color: #4C2D10;
+}
+
+.contact h2 {
+    background-color: var(--yellow);
+    padding: 0.2em;
+    color: var(--secondary-color);
+    font-size: 70px;
+}
+
+.contact {
+    background-color: var(--yellow);
+}
+
+.row {
+    margin-bottom: 1px;
+}
+
+
+.row .col {
+    padding: 5px;
+}
+
+.form-control {
+    border: 2px solid var(--sea-blue);
+    border-radius: 10px;
+    width: 80%;
+    padding: 10px;
+    font-size: 16px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: var(--sea-blue-dark);
+
+    box-shadow: 0 0 5px var(--sea-blue-dark);
+}
+
+
+textarea.form-control {
+    resize: vertical;
+}
+
+
+.form-floating {
+    margin-bottom: 15px;
+}
+
+
+/* Optional: make form responsive */
+@media (max-width: 576px) {
+    .row {
+        flex-direction: column;
+    }
+
+    .row .col {
+        width: 100%;
+    }
+}
+
+
+.nav-link {
+    text-decoration: none;
+    color: var(--secondary-color);
+    /* Bootstrap-like blue */
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Hover effect */
+.nav-link:hover {
+    color: var(--secondary-dark);
+}
+
+
+
+/********************************
+Project Details (Motion Graphics)
+**********************************/
 .pink {
     background-color: var(--pink);
     padding: 0.3em;
+}
+
+.yellow {
+    background-color: var(--yellow);
+    padding: 0.3em;
+}
+
+.background h2 {
+    color: var(--secondary-color);
+    font-size: 70px;
+}
+
+.background h3 {
+    font-size: 36px;
+    font-family: var(--bs-title-font);
+    color: var(--secondary-color)
+}
+
+.outcome h2 {
+    color: var(--secondary-color);
+    font-size: 70px;
+}
+
+.outcome h3 {
+    font-size: 36px;
+    font-family: var(--bs-title-font);
+    color: var(--secondary-color)
+}
+
+.process h2 {
+    color: var(--secondary-color);
+    font-size: 70px;
+}
+
+.process h3 {
+    font-size: 36px;
+    font-family: var(--bs-title-font);
+    color: var(--secondary-color)
 }
