@@ -40,6 +40,19 @@ Global Styles and UI Components
     padding: 1rem;
 }
 
+@media (max-width: 1024px) {
+    .navbar {
+        font-size: 15px;
+    }
+}
+
+
+@media (max-width: 1024px) {
+    footer {
+        font-size: 15px;
+    }
+}
+
 footer {
     /* Change footer background color */
     background-color: var(--bs-white);
@@ -53,7 +66,7 @@ footer {
 footer .footer-up {
     /* Optional: Change size of footer icon */
     width: 24px;
-    margin: 1rem;
+    margin: 0;
     color: var(--secondary-color);
 }
 
@@ -153,7 +166,13 @@ img {
 }
 
 .pTop {
-    padding-top: 5em;
+    padding-top: 3em;
+}
+
+@media (max-width: 1024px) {
+    section.hero {
+        padding-top: 1em;
+    }
 }
 
 .hero {
@@ -165,9 +184,6 @@ img {
     border-radius: 0px;
 }
 
-section {
-    padding: 0;
-}
 
 footer {
     background-color: var(--light-blue);
@@ -366,12 +382,144 @@ svg {
 /********************************
 Homepage
 **********************************/
+section.hero {
+    padding-block: 3.5em;
+}
+
+@media (max-width: 1024px) {
+    section.hero {
+        padding-block: 1em;
+    }
+}
+
+section.projects {
+    padding-block: 3.5em;
+}
+
+@media (max-width: 1024px) {
+    section.projects {
+        padding-block: 1em;
+    }
+}
+
+section.about {
+    padding-block: 3.5em;
+}
+
+@media (max-width: 1024px) {
+    section.about {
+        padding-block: 1em;
+    }
+}
+
+section.contact {
+    padding-block: 3.5em;
+}
+
+@media (max-width: 1024px) {
+    section.contact {
+        padding-block: 1em;
+    }
+}
+
+
+
+
+
 .projects h2 {
     background-color: var(--light-blue);
     padding: 0.2em;
     color: var(--secondary-color);
     font-size: 70px;
+    margin-bottom: 28px;
 }
+
+@media (max-width: 1024px) {
+    .projects h2 {
+        font-size: 36px;
+        margin-bottom: 28px;
+    }
+}
+
+.about h2 {
+    background-color: var(--pink);
+    padding: 0.2em;
+    color: var(--secondary-color);
+    font-size: 70px;
+    margin-bottom: 28px;
+}
+
+@media (max-width: 1024px) {
+    .about h2 {
+        font-size: 36px;
+        margin-bottom: 28px;
+    }
+}
+
+.contact h2 {
+    background-color: var(--yellow);
+    padding: 0.2em;
+    color: var(--secondary-color);
+    font-size: 70px;
+    margin-bottom: 28px;
+}
+
+@media (max-width: 1024px) {
+    .contact h2 {
+        font-size: 36px;
+        margin-bottom: 28 px;
+    }
+}
+
+
+
+
+
+.projects p {
+    font-size: 24px;
+    font-family: var(--bs-body-font);
+    padding-block: 18px
+}
+
+@media (max-width:1024px) {
+    .projects p {
+        font-size: 14px;
+        padding-block: 10px
+    }
+}
+
+.about p {
+    font-size: 24px;
+    font-family: var(--bs-body-font);
+    padding-block: 18px
+}
+
+@media (max-width:1024px) {
+    .about p {
+        font-size: 14px;
+        padding-block: 10px
+    }
+}
+
+.contact p {
+    font-size: 24px;
+    font-family: var(--bs-body-font);
+    padding-block: 28px
+}
+
+@media (max-width:1024px) {
+    .contact p {
+        font-size: 14px;
+        padding-block: 18px
+    }
+}
+
+
+
+
+
+
+
 
 
 
@@ -393,13 +541,26 @@ Homepage
     color: #4C2D10;
 }
 
+@media (max-width: 1024px) {
+    .sub-text {
+        font-size: 14px;
+    }
+}
+
 .card {
     border-radius: 18px;
     border-color: var(--sea-blue);
     border-width: 2px;
-    height: 416px;
-
+    height: 500px;
+    margin-bottom: 0px;
 }
+
+@media (max-width: 1024px) {
+    .card {
+        margin-bottom: 0px;
+    }
+}
+
 
 .card-title {
     font-size: 24px;
@@ -407,10 +568,22 @@ Homepage
     color: #4C2D10;
 }
 
+@media (max-width: 1024px) {
+    .card-title {
+        font-size: 18px;
+    }
+}
+
 .card-text {
     font-size: 18px;
     font-family: var(--bs-body-font);
     color: #4C2D10;
+}
+
+@media (max-width: 1024px) {
+    .card-text {
+        font-size: 14px;
+    }
 }
 
 .projects img {
@@ -420,17 +593,18 @@ Homepage
     border-width: 2px;
 }
 
-.about h2 {
-    background-color: var(--pink);
-    padding: 0.2em;
-    color: var(--secondary-color);
-    font-size: 70px;
-}
+
 
 .bigger {
     font-size: 36px;
     font-family: var(--bs-body-font);
     color: #4C2D10;
+}
+
+@media (max-width: 1024px) {
+    .bigger {
+        font-size: 24px;
+    }
 }
 
 .intro-text {
@@ -439,18 +613,25 @@ Homepage
     color: #4C2D10;
 }
 
+@media (max-width: 1024px) {
+    .intro-text {
+        font-size: 14px;
+    }
+}
+
 .tools h5 {
     font-size: 48px;
     font-family: var(--bs-title-font);
     color: #4C2D10;
 }
 
-.contact h2 {
-    background-color: var(--yellow);
-    padding: 0.2em;
-    color: var(--secondary-color);
-    font-size: 70px;
+@media (max-width: 1024px) {
+    .tools h5 {
+        font-size: 24px;
+    }
 }
+
+
 
 .contact {
     background-color: var(--yellow);
@@ -519,18 +700,58 @@ textarea.form-control {
 
 
 
+.about img {
+    max-width: 100%;
+    height: auto;
+    padding-block: 1px
+}
+
+input {
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+}
+
+
+
+
+
+
+
+
+
+
+
 /********************************
 Project Details (Motion Graphics)
 **********************************/
 .pink {
     background-color: var(--pink);
     padding: 0.3em;
+    margin-bottom: 1em
+}
+
+@media (max-width: 1024px) {
+    .pink {
+        margin-bottom: 0.5em
+    }
 }
 
 .yellow {
     background-color: var(--yellow);
     padding: 0.3em;
+    margin-bottom: 1em
 }
+
+@media (max-width: 1024px) {
+    .yellow {
+        margin-bottom: 0.5em
+    }
+}
+
+
+
+
 
 .background h2 {
     color: var(--secondary-color);
@@ -563,4 +784,341 @@ Project Details (Motion Graphics)
     font-size: 36px;
     font-family: var(--bs-title-font);
     color: var(--secondary-color)
+}
+
+
+
+
+
+.image-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.image-grid img {
+    width: 100%;
+    height: auto;
+    border-radius: 18px;
+    border: 2px solid var(--sea-blue);
+}
+
+@media (max-width: 1024px) {
+    .image-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+
+
+
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+}
+
+.gallery img {
+    width: 100%;
+    height: auto;
+    border-radius: 18px;
+    border: 2px solid var(--sea-blue);
+}
+
+.gallery img:nth-child(7) {
+    grid-column: 2;
+}
+
+@media (max-width: 1024px) {
+    .gallery {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .gallery img:nth-child(7) {
+        grid-column: auto;
+    }
+}
+
+.media-row {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.video-box,
+.text-box {
+    flex: 1;
+}
+
+.video-box video {
+    width: 100%;
+    height: auto;
+    border-radius: 18px;
+    border: 2px solid var(--sea-blue);
+}
+
+@media (max-width: 1024px) {
+    .media-row {
+        flex-direction: column;
+    }
+}
+
+
+
+
+
+
+section.mg-hero {
+    padding-block: 3.5em;
+}
+
+@media (max-width: 1024px) {
+    section.mg-hero {
+        padding-block: 1em;
+    }
+}
+
+section.background {
+    padding-block: 3.5em;
+}
+
+@media (max-width: 1024px) {
+    section.background {
+        padding-block: 1em;
+    }
+}
+
+section.process {
+    padding-block: 3.5em;
+}
+
+@media (max-width: 1024px) {
+    section.process {
+        padding-block: 1em;
+    }
+}
+
+section.outcome {
+    padding-block: 3.5em;
+}
+
+@media (max-width: 1024px) {
+    section.outcome {
+        padding-block: 1em;
+    }
+}
+
+
+
+
+
+h2 {
+    margin-bottom: 20px;
+}
+
+@media (max-width: 1024px) {
+    h2 {
+        margin-bottom: 5px;
+    }
+}
+
+.background h2 {
+    font-size: 70px;
+}
+
+@media (max-width: 1024px) {
+    .background h2 {
+        font-size: 36px;
+    }
+}
+
+.process h2 {
+    font-size: 70px;
+}
+
+@media (max-width: 1024px) {
+    .process h2 {
+        font-size: 36px;
+    }
+}
+
+.outcome h2 {
+    font-size: 70px;
+}
+
+@media (max-width: 1024px) {
+    .outcome h2 {
+        font-size: 36px;
+    }
+}
+
+
+
+
+
+h3 {
+    margin-bottom: 5px;
+}
+
+@media (max-width: 1024px) {
+    h3 {
+        margin-bottom: 3px;
+    }
+}
+
+.background h3 {
+    font-size: 36px;
+}
+
+@media (max-width: 1024px) {
+    .background h3 {
+        font-size: 18px;
+    }
+}
+
+.process h3 {
+    font-size: 36px;
+}
+
+@media (max-width: 1024px) {
+    .process h3 {
+        font-size: 18px;
+    }
+}
+
+.outcome h3 {
+    font-size: 36px;
+}
+
+@media (max-width: 1024px) {
+    .outcome h3 {
+        font-size: 18px;
+    }
+}
+
+
+
+
+
+.background p {
+    font-size: 24px;
+    font-family: var(--bs-body-font);
+    padding-block: 30px;
+}
+
+@media (max-width: 1024px) {
+    .background p {
+        font-size: 14px;
+        padding-block: 12px;
+    }
+}
+
+.process p {
+    font-size: 24px;
+    font-family: var(--bs-body-font);
+    padding-block: 30px;
+}
+
+@media (max-width: 1024px) {
+    .process p {
+        font-size: 14px;
+        padding-block: 12px;
+    }
+}
+
+.outcome p {
+    font-size: 24px;
+    font-family: var(--bs-body-font);
+    padding-block: 30px;
+}
+
+@media (max-width: 1024px) {
+    .outcome p {
+        font-size: 14px;
+        padding-block: 12px;
+    }
+}
+
+
+
+
+
+
+
+
+
+/********************************
+Project Details (Editing)
+**********************************/
+section.edit-hero {
+    padding-block: 3.5em;
+}
+
+@media (max-width: 1024px) {
+    section.edit-hero {
+        padding-block: 1em;
+    }
+}
+
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: auto;
+    border-radius: 18px;
+    border: 2px solid var(--sea-blue);
+}
+
+.gallery-grid img:nth-child(7) {
+    grid-column: 1;
+}
+
+@media (max-width: 1024px) {
+    .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .gallery-grid img:nth-child(9) {
+        grid-column: auto;
+    }
+}
+
+
+
+/********************************
+Project Details (Graphics Design)
+**********************************/
+.media-row {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.img-box,
+.text-box {
+    flex: 1;
+}
+
+.img-box img {
+    width: 100%;
+    height: auto;
+    border-radius: 18px;
+    border: 2px solid var(--sea-blue);
+}
+
+@media (max-width: 1024px) {
+    .media-row {
+        flex-direction: column;
+    }
 }
